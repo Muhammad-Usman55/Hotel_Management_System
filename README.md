@@ -1,50 +1,36 @@
-# 🏨 Hotel Management System (DSA Project)
+# Hotel Management System (C++ / DSA)
 
-A command-line based Hotel Management System developed in **C++**, designed using core **Data Structures and Algorithms (DSA)** concepts. This project simulates hotel operations such as guest management, room reservations, and event handling with a focus on **object-oriented programming**.
+A menu-driven C++ coursework application demonstrating object-oriented design and data structures through simulated hotel operations.
 
----
+## Features
 
-## 📌 Features
+- Guest and room management
+- Room reservations using FIFO queue logic
+- Event and attendee management
+- Console-based interface
 
-- 🔑 **Room Management:** Add and track room occupancy status.
-- 👤 **Guest Management:** Store and display guest information.
-- 📋 **Reservation System:** Handle bookings using a queue for FIFO logic.
-- 🎉 **Event Handling:** Manage guest-attended hotel events.
-- 🖥️ **User Interface:** Menu-driven interface for easy interaction.
+## Technical concepts
 
----
+C++, queues, lists, classes and dynamic memory management. The project models guests, rooms, reservations, events and hotel operations.
 
-## 🧠 DSA Concepts Used
+## Repository structure
 
-| Concept | Usage |
-|--------|-------|
-| **Queue** | For managing room reservations in a chronological order (`BookingQueue`). |
-| **List (std::list)** | For managing dynamic collections like guests, rooms, and event attendees. |
+- [Final C++ source](Hotel%20Management%20System/%28Phase%204%29%20Final%20dsa%20project.cpp)
+- Project proposal, class design, DSA documentation and presentation in [Hotel Management System/](Hotel%20Management%20System/)
+- [LICENSE](LICENSE)
 
----
+## Build from source
 
-## 💻 Tools Used
+From the repository root:
 
-- **Language:** C++
-- **DSA:** Queue, List
-- **Concepts:** Object-Oriented Programming, Dynamic Memory Allocation
+```bash
+g++ "Hotel Management System/(Phase 4) Final dsa project.cpp" -o hotel
+```
 
----
+Run the compiled executable using your platform's command. A compatible compiler is required; platform-specific code may require a matching environment. Prefer compiling the source rather than running a prebuilt binary.
 
-## 🧾 Project Structure
+This project is an educational simulation. Use fictional guest records rather than real personal information.
 
-- `Guest` class: Handles guest info.
-- `Room` class: Manages room status.
-- `Reservation` class: Links a guest with a room.
-- `BookingQueue` class: Queue structure to manage reservations.
-- `Event` class: Tracks guests attending an event.
-- `Hotel` class: The main control hub of the system.
-- `main()` function: Provides a menu-driven CLI interface.
+## License
 
----
-
-## 🚀 How to Run
-
-1. **Compile the code** using a C++ compiler:
-   ```bash
-   g++ hotel_management.cpp -o hotel
+See [LICENSE](LICENSE).
